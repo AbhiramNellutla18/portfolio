@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import { Analytics } from '@vercel/analytics/next';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 import { profile } from '@/data/profile';
 import './globals.css';
 import './glass.css';
@@ -35,4 +37,4 @@ export const metadata: Metadata = {
     images: [shareImage],
   },
 };
-export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body><a className="skip" href="#main">Skip to content</a>{children}</body></html>}
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body><a className="skip" href="#main">Skip to content</a>{children}<Analytics /><SpeedInsights /></body></html>}
